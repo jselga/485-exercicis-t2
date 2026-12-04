@@ -11,7 +11,7 @@ El material actual està organitzat en dos projectes de **NetBeans**:
 | [`ExemplesMetodes`](ExemplesMetodes/) | Exemples de mètodes | [Consultar els fitxers `.java` de `src`](https://github.com/jselga/485-exercicis-t2/tree/main/ExemplesMetodes/src) |
 | [`Metodes1`](Metodes1/) | Exercicis de mètodes | [Consultar els fitxers `.java` de `src`](https://github.com/jselga/485-exercicis-t2/tree/main/Metodes1/src) |
 
-Pots obrir cada carpeta com un projecte de NetBeans o, si només vols consultar el codi, obrir els enllaços web de la taula i entrar a les carpetes i fitxers Java. Els projectes també es poden obrir a NetBeans des de la carpeta descarregada: selecciona **Obre projecte** i tria la carpeta `ExemplesMetodes` o `Metodes1`.
+Pots obrir cada carpeta com un projecte de NetBeans o, si només vols consultar el codi, obrir els enllaços web de la taula i entrar a les carpetes i fitxers Java. Els projectes també es poden obrir a NetBeans des de la carpeta descarregada: selecciona **Obre projecte** i tria la carpeta que vulguis consultar.
 
 ## Abans de començar
 
@@ -65,7 +65,7 @@ Obre la carpeta `485-exercicis-t2` amb l’explorador de fitxers o amb l’entor
 
 ## Com obtenir les actualitzacions
 
-Quan el professorat indiqui que hi ha material nou o corregit:
+Quan el professor indiqui que hi ha material nou o corregit:
 
 1. Assegura’t que no tens cap fitxer obert des de la carpeta `485-exercicis-t2`.
 2. Obre el **Terminal** d’Ubuntu.
@@ -85,7 +85,7 @@ Quan el professorat indiqui que hi ha material nou o corregit:
 
 5. Espera que acabi. Si no apareixen errors, torna a obrir els fitxers: ja tindràs la versió més recent.
 
-**Recorda:** `git pull` funciona correctament si no has modificat els fitxers del repositori. Per això, guarda sempre els teus exercicis en una carpeta diferent. Si Git mostra un missatge d’error, no esborris ni sobreescriguis fitxers: conserva el missatge i demana ajuda al professorat.
+**Recorda:** `git pull` funciona correctament si no has modificat els fitxers del repositori. Per això, guarda sempre els teus exercicis en una carpeta diferent. Si Git mostra un missatge d’error, no esborris ni sobreescriguis fitxers: conserva el missatge i demana ajuda al professor.
 
 ## Alternativa sense instal·lar Git: descarregar un ZIP
 
@@ -101,4 +101,4 @@ Per obtenir les actualitzacions amb aquesta opció, torna a descarregar el ZIP i
 
 ## Si tens cap problema
 
-Comprova primer que ets dins de la carpeta correcta al terminal i que has escrit l’ordre tal com apareix en aquestes instruccions. Si encara no funciona, copia el missatge d’error o fes-ne una captura i consulta el professorat.
+Comprova primer que ets dins de la carpeta correcta al terminal i que has escrit l’ordre tal com apareix en aquestes instruccions. Si encara no funciona, copia el missatge d’error o fes-ne una captura i consulta el professor.
