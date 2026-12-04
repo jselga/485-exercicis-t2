@@ -1,0 +1,9 @@
+# Configuració local de NetBeans
+/nbproject/private/
+/nb-configuration.xml
+
+# Fitxers generats en compilar
+/build/
+/dist/
+/target/
+*.class
