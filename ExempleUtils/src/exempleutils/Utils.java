@@ -16,6 +16,8 @@ public class Utils {
 
     /**
      * Llegeix un enter vàlid. Si l'usuari s'equivoca, ho torna a demanar.
+     *
+     * @return {@code int} un enter vàlid
      */
     public static int readInt() {
         System.out.print("Introdueix un número enter: ");
@@ -26,7 +28,13 @@ public class Utils {
         }
         return sc.nextInt();
     }
-
+    /**
+     * Llegeix un enter vàlid. Si l'usuari s'equivoca, ho torna a demanar.
+     *
+     * @param message missatge personalitzat per mostrar a l'usuari indicant
+     * quina     * dada demanem
+     * @return @return {@code int} un enter vàlid
+     */
     public static int readInt(String message) {
         System.out.println(message);
         while (!sc.hasNextInt()) {
@@ -38,10 +46,15 @@ public class Utils {
     }
 
     /**
-     * Llegeix un enter dins un rang [min, max].
      *
+     * @param message missatge personalitzat per mostrar a l'usuari indicant
+     * quina
+     * @param min valor mínim vàlid
+     * @param max valor màxim vàlid
+     * @return
      */
     public static int readInt(String message, int min, int max) {
+        message = message + " [" + min + "-" + max + "]";
         int num = readInt(message);
         while (num < min || num > max) {
             System.out.println("Error: valor fora del rang (" + min + " - " + max + ")");

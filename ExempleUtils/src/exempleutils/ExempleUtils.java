@@ -17,9 +17,9 @@ public class ExempleUtils {
         int n = Utils.readInt("Introduiex un enter");
         System.out.println("Has introduït: " + n);
 
-        int edat = Utils.readInt("Escriu la teva edat [0-120]", 0, 120);
+        int edat = Utils.readInt("Escriu la teva edat", 0, 120);
         System.out.println("Edat vàlida: " + edat);
-        int nota = Utils.readInt("Escriu la teva nota [0-10]", 0, 10);
+        int nota = Utils.readInt("Escriu la teva nota", 0, 10);
         System.out.println("La nota és " + nota);
     }
 
