@@ -3,7 +3,7 @@
  * To change this template file, choose Tools | Templates
  * and open the template in the editor.
  */
-package ExercicisMetodes1;
+package exercicismetodes1;
 
 import java.util.Scanner;
 
@@ -11,7 +11,7 @@ import java.util.Scanner;
  *
  * @author david
  */
-public class Ex_12 {
+public class Ex12 {
 
     /**
      * @param args the command line arguments

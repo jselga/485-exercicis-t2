@@ -3,7 +3,7 @@
  * To change this template file, choose Tools | Templates
  * and open the template in the editor.
  */
-package ExercicisMetodes1;
+package exercicismetodes1;
 
 import java.util.Scanner;
 
@@ -11,7 +11,7 @@ import java.util.Scanner;
  *
  * @author david
  */
-public class Ex_14 {
+public class Ex14b {
 
     /**
      * @param args the command line arguments
@@ -19,7 +19,7 @@ public class Ex_14 {
     public static void main(String[] args) {
 
         int[] v = new int[5];
-        v = omplirTaulaParells(v);
+        omplirTaulaParells(v);
 
         System.out.println("El vector queda de la següent manera: ");
         for (int i = 0; i < v.length; i++) {
@@ -28,7 +28,7 @@ public class Ex_14 {
         System.out.println("");
     }
 
-    public static int[] omplirTaulaParells(int[] taula) {
+    public static void omplirTaulaParells(int[] taula) {
 
         Scanner sc = new Scanner(System.in);
         int i = 0, num;
@@ -41,8 +41,6 @@ public class Ex_14 {
                 i++;
             }
         }
-        return taula;
-
     }
 
 }
